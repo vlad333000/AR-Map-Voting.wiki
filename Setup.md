@@ -4,7 +4,7 @@
 
 Do modifications listed below into your server config file.
 
-### 1.1. Add addon GUID
+### 1.1. Add Map Voting addon
 
 Add addon GUID into `"mods"` parameter:
 
