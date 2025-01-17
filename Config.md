@@ -163,6 +163,60 @@ Time in seconds.
 "thresholdTime": 10
 ```
 
+### threshouldCount
+
+Minimum number of players to apply threshould time.
+
+```json
+"threshouldCount": 1
+```
+
+Type: `integer` or `boolean`
+
+#### boolean
+
+If set to `true` then value defined in voting scenario will be used (Default: `1`), otherwise this condition will not count.
+
+```json
+"threshouldCount": false
+```
+
+#### integer
+
+Number of player that should voted to apply threhould time.
+
+```json
+"threhouldCount": 2
+```
+
+### `threhouldPercentage`
+
+Percentage of player that should voted to apply threhould time.
+
+```json
+"threhouldPercentage": 100.0
+```
+
+Type: `number` or `boolean`
+
+Default: `true`
+
+#### boolean
+
+If set to `true` then value defined in voting scenario will be used (Default: `50%`), otherwise this condition will not count.
+
+```json
+"threhouldPercentage": false
+```
+
+#### number
+
+Percentage value from `0.0` to `100.0`.
+
+```json
+"threhouldPercentage": 30.0
+```
+
 ## Complete example
 
 ```json
