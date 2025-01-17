@@ -75,6 +75,22 @@ Avaiable options:
 
 For manual adding ability to player use `V30_MapVoting_GameModeComponent.GivePlayerVoteAbility(playerId)` function.
 
+### `list`
+
+Defines list of scenarios for some modes.
+
+```json
+"list": [ "{DAA03C6E6099D50F}Missions/24_CombatOps.conf", "{DFAC5FABD11F2390}Missions/26_CombatOpsEveron.conf" ]
+```
+
+Type: `array` or `scenario` (see below)
+
+Default: `[]`
+
+#### whitelist
+
+Only scenarios specified in this list will be avaiable for voting.
+
 ### `mode`
 
 Defines how the list of scenarios available for voting will be formed.
@@ -216,6 +232,24 @@ Time in seconds.
 
 ```json
 "time": 60
+```
+
+## Scenarios
+
+### Random
+
+If voted then run randomly any of the avaiable scenarios.
+
+```json
+"#random"
+```
+
+### Mission header
+
+Specify scenario by it's header.
+
+```json
+"{C41618FD18E9D714}Missions/23_Campaign_Arland.conf"
 ```
 
 ## Complete example
