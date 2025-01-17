@@ -28,21 +28,6 @@ C:\Users\Vlad\Documents\My Games\ArmaReforger\profile\V30\MapVoting\config.json
 
 ## Parameters
 
-### `mode`
-
-Defines how the list of scenarios available for voting will be formed.
-
-```json
-"mode": "whitelist"
-```
-
-Type: `string`
-
-Default: `"whitelist"`
-
-Avaiable options:
-
-* `"whitelist"` - only scenarios defined in `"list"` parameter will be avaible for voting.
 
 ### `count`
 
@@ -90,6 +75,22 @@ Avaiable options:
 
 For manual adding ability to player use `V30_MapVoting_GameModeComponent.GivePlayerVoteAbility(playerId)` function.
 
+### `mode`
+
+Defines how the list of scenarios available for voting will be formed.
+
+```json
+"mode": "whitelist"
+```
+
+Type: `string`
+
+Default: `"whitelist"`
+
+Avaiable options:
+
+* `"whitelist"` - only scenarios defined in `"list"` parameter will be avaible for voting.
+
 ### `skipRepeats`
 
 Skip scenario that has been voted last time.
@@ -133,28 +134,6 @@ Time in seconds.
 "time": 60
 ```
 
-### `thresholdTime`
-
-Additional time limit that applies if conditions defined by `thresholdPercentage` or `thresholdCount` are meet.
-Time defined by `time` parameter is continue to count, lower of both will be used.
-If at some point condition will not meet then this addition time limit is no more applies and time returns to defined by `time` option.
-
-```json
-"thresholdTime": 60
-```
-
-Type: `number` or `boolean`
-
-Default: `true`
-
-#### boolean
-
-If set to `true` then value defined in voting scenario will be used (Default: 30), otherwise it will be completely disabled.
-
-```json
-"thresholdTime": false
-```
-
 #### number
 
 Time in seconds.
@@ -163,12 +142,12 @@ Time in seconds.
 "thresholdTime": 10
 ```
 
-### threshouldCount
+### thresholdCount
 
 Minimum number of players to apply threshould time.
 
 ```json
-"threshouldCount": 1
+"thresholdCount": 1
 ```
 
 Type: `integer` or `boolean`
@@ -215,6 +194,28 @@ Percentage value from `0.0` to `100.0`.
 
 ```json
 "threhouldPercentage": 30.0
+```
+
+### `thresholdTime`
+
+Additional time limit that applies if conditions defined by `thresholdPercentage` or `thresholdCount` are meet.
+Time defined by `time` parameter is continue to count, lower of both will be used.
+If at some point condition will not meet then this addition time limit is no more applies and time returns to defined by `time` option.
+
+```json
+"thresholdTime": 60
+```
+
+Type: `number` or `boolean`
+
+Default: `true`
+
+#### boolean
+
+If set to `true` then value defined in voting scenario will be used (Default: 30), otherwise it will be completely disabled.
+
+```json
+"thresholdTime": false
 ```
 
 ## Complete example
