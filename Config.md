@@ -106,14 +106,6 @@ Default: `false`
 Last voted scenario is saved in `$profile:V30/MapVoting/last.json`.
 For `whitelist` mode it is 0-based index of scenario in `"list"` parameter, except `#random` option.
 
-#### number
-
-Time in seconds.
-
-```json
-"thresholdTime": 10
-```
-
 ### thresholdCount
 
 Minimum number of players to apply threshould time.
@@ -122,7 +114,7 @@ Minimum number of players to apply threshould time.
 "thresholdCount": 1
 ```
 
-Type: `integer` or `boolean`
+Type: `boolean` or `integer`
 
 #### boolean
 
@@ -148,7 +140,7 @@ Percentage of player that should voted to apply threhould time.
 "threhouldPercentage": 100.0
 ```
 
-Type: `number` or `boolean`
+Type: `boolean` or `number`
 
 Default: `true`
 
@@ -178,7 +170,7 @@ If at some point condition will not meet then this addition time limit is no mor
 "thresholdTime": 60
 ```
 
-Type: `number` or `boolean`
+Type: `boolean` or `number`
 
 Default: `true`
 
@@ -188,6 +180,14 @@ If set to `true` then value defined in voting scenario will be used (Default: 30
 
 ```json
 "thresholdTime": false
+```
+
+#### number
+
+Time in seconds.
+
+```json
+"thresholdTime": 10
 ```
 
 ### `time`
