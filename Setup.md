@@ -17,7 +17,7 @@ Add addon GUID into `"mods"` parameter:
 
 ### 1.2. (Optional) Add dependencies
 
-_If not done then server will automatically download and activate these addons for you_
+_If you do not do this, the server will automatically load and disable all dependencies._
 
 Additionaly you can add GUIDs of dependencies into `"mods"` parameter:
 
