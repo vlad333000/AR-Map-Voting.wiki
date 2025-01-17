@@ -60,7 +60,7 @@ Because Arma Reforger Server currently display in server browser only first scen
 
 1. Download Arma Reforger Tools.
 2. Create new addon.
-2.1. Add "Map Voting" into dependencies of your addon.
+    * Add "Map Voting" into dependencies of your addon.
 3. Use "Override in 'YouProjectName'" option on `V30MapVoting/Missions/V30_MapVoting_Mission.conf` file.
 4. Replace some properties with yours:
     * `Name`
