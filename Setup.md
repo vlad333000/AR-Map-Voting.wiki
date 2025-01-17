@@ -56,7 +56,7 @@ Setup config for your needs acording to [config description page](https://github
 
 ## 4. (Optional) Setup server mission preview
 
-Because Arma Reforger Server currently display in server browser only first scenario that runned on the server it is good to edit voting scenario mission header for your needs:
+Since the server browser currently only displays the first scenario running on the server, it is recommended to edit the voting scenario mission header to suit your needs:
 
 1. Download Arma Reforger Tools.
 2. Create new addon.
