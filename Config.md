@@ -106,34 +106,6 @@ Default: `false`
 Last voted scenario is saved in `$profile:V30/MapVoting/last.json`.
 For `whitelist` mode it is 0-based index of scenario in `"list"` parameter, except `#random` option.
 
-### `time`
-
-Defines total time for voting.
-
-```json
-"time": 300
-```
-
-Type: `number` or `boolean`
-
-Default: `true`
-
-#### boolean
-
-If set to `true` then time defined in voting scenario will be used (Default: 5 minutes), otherwise no time limit is applying.
-
-```json
-"time": false
-```
-
-#### number
-
-Time in seconds.
-
-```json
-"time": 60
-```
-
 #### number
 
 Time in seconds.
@@ -216,6 +188,34 @@ If set to `true` then value defined in voting scenario will be used (Default: 30
 
 ```json
 "thresholdTime": false
+```
+
+### `time`
+
+Defines total time for voting.
+
+```json
+"time": 300
+```
+
+Type: `number` or `boolean`
+
+Default: `true`
+
+#### boolean
+
+If set to `true` then time defined in voting scenario will be used (Default: 5 minutes), otherwise no time limit is applying.
+
+```json
+"time": false
+```
+
+#### number
+
+Time in seconds.
+
+```json
+"time": 60
 ```
 
 ## Complete example
