@@ -106,7 +106,7 @@ Default: `false`
 Last voted scenario is saved in `$profile:V30/MapVoting/last.json`.
 For `whitelist` mode it is 0-based index of scenario in `"list"` parameter, except `#random` option.
 
-### thresholdCount
+### `thresholdCount`
 
 Minimum number of players to apply threshold time.
 
@@ -116,7 +116,7 @@ Minimum number of players to apply threshold time.
 
 Type: `boolean` or `integer`
 
-#### boolean
+#### `boolean`
 
 If set to `true` then value defined in voting scenario will be used (Default: `1`), otherwise this condition will not count.
 
@@ -124,7 +124,7 @@ If set to `true` then value defined in voting scenario will be used (Default: `1
 "thresholdCount": false
 ```
 
-#### integer
+#### `integer`
 
 Number of player that should voted to apply threshold time.
 
@@ -144,7 +144,7 @@ Type: `boolean` or `number`
 
 Default: `true`
 
-#### boolean
+#### `boolean`
 
 If set to `true` then value defined in voting scenario will be used (Default: `50%`), otherwise this condition will not count.
 
@@ -152,7 +152,7 @@ If set to `true` then value defined in voting scenario will be used (Default: `5
 "thresholdPercentage": false
 ```
 
-#### number
+#### `number`
 
 Percentage value from `0.0` to `100.0`.
 
@@ -174,7 +174,7 @@ Type: `boolean` or `number`
 
 Default: `true`
 
-#### boolean
+#### `boolean`
 
 If set to `true` then value defined in voting scenario will be used (Default: 30), otherwise it will be completely disabled.
 
@@ -182,7 +182,7 @@ If set to `true` then value defined in voting scenario will be used (Default: 30
 "thresholdTime": false
 ```
 
-#### number
+#### `number`
 
 Time in seconds.
 
@@ -202,7 +202,7 @@ Type: `number` or `boolean`
 
 Default: `true`
 
-#### boolean
+#### `boolean`
 
 If set to `true` then time defined in voting scenario will be used (Default: 5 minutes), otherwise no time limit is applying.
 
@@ -210,7 +210,7 @@ If set to `true` then time defined in voting scenario will be used (Default: 5 m
 "time": false
 ```
 
-#### number
+#### `number`
 
 Time in seconds.
 
