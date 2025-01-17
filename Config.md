@@ -83,7 +83,7 @@ Defines list of scenarios for some modes.
 "list": [ "{DAA03C6E6099D50F}Missions/24_CombatOps.conf", "{DFAC5FABD11F2390}Missions/26_CombatOpsEveron.conf" ]
 ```
 
-Type: `array` or `scenario` (see [below](https://github.com/vlad333000/AR-Map-Voting/wiki/Config#scenarios))
+Type: `array` of `scenario` (see [below](https://github.com/vlad333000/AR-Map-Voting/wiki/Config#scenarios))
 
 Default: `[]`
 
@@ -238,7 +238,7 @@ Time in seconds.
 
 ### Random
 
-If voted then run randomly any of the avaiable scenarios.
+Randomly selects one of the remaining scenarios.
 
 ```json
 "#random"
