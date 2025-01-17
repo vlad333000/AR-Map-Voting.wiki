@@ -108,7 +108,7 @@ For `whitelist` mode it is 0-based index of scenario in `"list"` parameter, exce
 
 ### thresholdCount
 
-Minimum number of players to apply threshould time.
+Minimum number of players to apply threshold time.
 
 ```json
 "thresholdCount": 1
@@ -121,23 +121,23 @@ Type: `boolean` or `integer`
 If set to `true` then value defined in voting scenario will be used (Default: `1`), otherwise this condition will not count.
 
 ```json
-"threshouldCount": false
+"thresholdCount": false
 ```
 
 #### integer
 
-Number of player that should voted to apply threhould time.
+Number of player that should voted to apply threshold time.
 
 ```json
-"threhouldCount": 2
+"thresholdCount": 2
 ```
 
-### `threhouldPercentage`
+### `thresholdPercentage`
 
-Percentage of player that should voted to apply threhould time.
+Percentage of player that should voted to apply threshold time.
 
 ```json
-"threhouldPercentage": 100.0
+"thresholdPercentage": 100.0
 ```
 
 Type: `boolean` or `number`
@@ -149,7 +149,7 @@ Default: `true`
 If set to `true` then value defined in voting scenario will be used (Default: `50%`), otherwise this condition will not count.
 
 ```json
-"threhouldPercentage": false
+"thresholdPercentage": false
 ```
 
 #### number
@@ -157,7 +157,7 @@ If set to `true` then value defined in voting scenario will be used (Default: `5
 Percentage value from `0.0` to `100.0`.
 
 ```json
-"threhouldPercentage": 30.0
+"thresholdPercentage": 30.0
 ```
 
 ### `thresholdTime`
@@ -222,11 +222,14 @@ Time in seconds.
 
 ```json
 {
-    "time": false,
-    "thresholdTime": 10,
-    "thresholdPercentage": 0.50,
-    "thresholdCount": 1,
+    "count": 3,
+    "countPreserveRandom": true,
+    "giveVoteAbility": "all",
     "mode": "whitelist",
+    "skipRepeats": true,
+    "thresholdCount": 1,
+    "thresholdPercentage": 0.50,
+    "thresholdTime": 10,
     "list": [
         "#random",
         "{C41618FD18E9D714}Missions/23_Campaign_Arland.conf",
@@ -234,8 +237,6 @@ Time in seconds.
         "{C700DB41F0C546E1}Missions/23_Campaign_NorthCentral.conf",
         "{ECC61978EDCC2B5A}Missions/23_Campaign.conf"
     ],
-    "count": 3,
-    "countPreserveRandom": true
-    "giveVoteAbility": "all"
+    "time": false
 }
 ```
