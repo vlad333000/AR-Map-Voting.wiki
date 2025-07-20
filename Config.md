@@ -234,6 +234,24 @@ Time in seconds.
 "time": 60
 ```
 
+### `runMethod`
+
+Defines method to run voted scenario.
+
+```json
+"runMethod": "RequestScenarioChangeTransition"
+```
+
+Type: `string`
+
+Default: `RequestScenarioChangeTransition`
+
+Avaialbe options:
+
+*. `"RequestScenarioChangeTransition"` - using vanilas `GameTransitions.RequestScenarioChangeTransition` method, don't require server to be restarted (Prefered, but currently generate `JIP_ERROR`)
+*. `"Podval"` - method used for Podval Community servers
+*. `"ScriptedRestart"` - voted scenario will be written into `"$profile:V30/MapVoting/voted.json"` file and game will be closed, so any external sript after exit from game executable can restart server with new config file with new scenario. (Example of these script can be found in [External folder](https://github.com/vlad333000/AR-Map-Voting/tree/main/External))
+
 ## Scenarios
 
 ### Random
