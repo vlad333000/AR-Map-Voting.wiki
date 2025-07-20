@@ -1,5 +1,8 @@
 # Setup
 
+> [!IMPORTANT]
+> Because current default method of running scenarios generates `JIP_ERROR`, I implement alternative method which require server to be restarted. To use it you must follow [these steps](https://github.com/vlad333000/AR-Map-Voting/wiki/Setup#jip-error-fix).
+
 ## 1. Setup server config
 
 Do modifications listed below into your server config file.
@@ -73,3 +76,9 @@ Since the server browser currently only displays the first scenario running on t
     * `Game Mode`
 5. Upload your addon into Reforger Workshop.
 6. Add your addon into your server config.
+
+## jip-error-fix
+
+1. Setup entire config according to instructions above.
+2. Set `"runMethod"` option to `"ScriptedRestart"`.
+3. Use any external script that can restart server with new scenario (Example of these script you can find in External folder of this Repo)
