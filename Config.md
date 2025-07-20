@@ -239,7 +239,7 @@ Time in seconds.
 Defines method to run voted scenario.
 
 ```json
-"runMethod": "RequestScenarioChangeTransition"
+"runMethod": "ScriptedRestart"
 ```
 
 Type: `string`
