@@ -81,4 +81,4 @@ Since the server browser currently only displays the first scenario running on t
 
 1. Setup entire config according to instructions above.
 2. Set `"runMethod"` option to `"ScriptedRestart"`.
-3. Use any external script that can restart server with new scenario (Example of these script you can find in External folder of this Repo)
+3. Use any external script that can restart server with new scenario (Example of these script you can find in [External folder](https://github.com/vlad333000/AR-Map-Voting/tree/main/External))
